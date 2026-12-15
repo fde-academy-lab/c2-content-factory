@@ -23,6 +23,6 @@ The other days are added here as they are uploaded.
 |---|---|---|
 | `README.md` | everyone, first | the run table and the order to study in |
 | `1_in_class_training_content/` | every learner, in class | the session handouts and notebooks |
-| `2_take_home_mandatory/` | every learner | after class: practice notebooks and assignments |
+| `2_take_home/` | every learner | after class: practice notebooks and assignments |
 | `3_study_material_for_students/` | every learner | after class and before interviews: study notes |
 | `data/` | the notebooks | the shared ticket dataset |

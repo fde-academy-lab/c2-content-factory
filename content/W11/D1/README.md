@@ -37,10 +37,10 @@ python -m spacy download en_core_web_sm
 |---|---|
 | Study notes for the morning, start here | `3_study_material_for_students/C2_W11_D01_s1_study_notes.pdf` |
 | Study notes for the afternoon | `3_study_material_for_students/C2_W11_D01_s2_study_notes.pdf` |
-| Practice 1: cleaning, negation, bag of words, n-grams, TF-IDF by hand | `2_take_home_mandatory/C2_W11_D01_practice01_from_text_to_counts.ipynb` |
-| Practice 2: CBOW in NumPy, PII masking, BM25 against semantic search | `2_take_home_mandatory/C2_W11_D01_practice02_from_counts_to_meaning.ipynb` |
-| Assignment 1: amounts and merchants | `2_take_home_mandatory/C2_W11_D01_assignment1_amounts_and_merchants.ipynb` |
-| Assignment 2: a fastText typo fixer | `2_take_home_mandatory/C2_W11_D01_assignment2_typo_fixer_fasttext.ipynb` |
+| Practice 1: cleaning, negation, bag of words, n-grams, TF-IDF by hand | `2_take_home/C2_W11_D01_practice01_from_text_to_counts.ipynb` |
+| Practice 2: CBOW in NumPy, PII masking, BM25 against semantic search | `2_take_home/C2_W11_D01_practice02_from_counts_to_meaning.ipynb` |
+| Assignment 1: amounts and merchants | `2_take_home/C2_W11_D01_assignment1_amounts_and_merchants.ipynb` |
+| Assignment 2: a fastText typo fixer | `2_take_home/C2_W11_D01_assignment2_typo_fixer_fasttext.ipynb` |
 
 ## The order to study in
 
