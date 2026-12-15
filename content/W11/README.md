@@ -22,8 +22,7 @@ The other days are added here as they are uploaded.
 | Folder | Who opens it | When |
 |---|---|---|
 | `README.md` | everyone, first | the run table and the order to study in |
-| `1_in_class_training_content/` | the trainer projects it; learners follow | in class: handouts and notebooks |
+| `1_in_class_training_content/` | every learner, in class | the session handouts and notebooks |
 | `2_take_home_mandatory/` | every learner | after class: practice notebooks and assignments |
 | `3_study_material_for_students/` | every learner | after class and before interviews: study notes |
-| `4_trainer_only/` | the trainer and the TAs | before and during the day |
 | `data/` | the notebooks | the shared ticket dataset |

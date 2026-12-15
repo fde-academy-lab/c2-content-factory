@@ -2,31 +2,21 @@
 
 Which product, reference number and date is each bank support ticket about, and does knowing what words mean route tickets better than counting them? Two sessions on one shared dataset of 2,241 bank tickets with a frozen train and test split.
 
-## The run table
+## What was covered in class
 
-The morning session runs 120 minutes and the afternoon session runs 240 minutes. Both plans come from the session handouts.
-
-| Block | Minutes | Who acts | Open |
-|---|---|---|---|
-| Morning: the bank's question and the metric | 5 | trainer | `1_in_class_training_content/slides/C2_W11_D01_s1_spacy_handout_STUDENT.pdf` |
-| The spaCy pipeline: tokens, lemmas, POS, domain stop words | 15 | trainer | `notebooks/C2_W11_D01_s1_01_spacy_pipeline_STUDENT.ipynb` |
-| Your turn: top verbs per route, search by lemma | 10 | learners | the same notebook |
-| Named entities and the exact-span scorer | 20 | trainer | `notebooks/C2_W11_D01_s1_02_named_entities_STUDENT.ipynb` |
-| Rules: regex, Matcher, PhraseMatcher, EntityRuler | 20 | trainer | `notebooks/C2_W11_D01_s1_03_rules_and_matchers_STUDENT.ipynb` |
-| Lab: the ticket field extractor | 45 | learners | `notebooks/C2_W11_D01_s1_04_lab_ticket_extractor_STUDENT.ipynb` |
-| Close: recall questions, Assignment 1 set | 5 | trainer | `2_take_home_mandatory/C2_W11_D01_assignment1_amounts_and_merchants_STUDENT.ipynb` |
-| Afternoon: recall answers, the bank's question | 10 | trainer | `1_in_class_training_content/slides/C2_W11_D01_s2_word_vectors_handout_STUDENT.pdf` |
-| Pretrained vectors, cosine by hand, neighbours, analogies | 30 | trainer | `notebooks/C2_W11_D01_s2_01_pretrained_word_vectors_STUDENT.ipynb` |
-| Your turn: odd one out, query expansion | 10 | learners | the same notebook |
-| Where vectors mislead: two meanings, bias, jargon | 25 | trainer, then learners | `notebooks/C2_W11_D01_s2_02_where_vectors_mislead_STUDENT.ipynb` |
-| Break | 10 | everyone | |
-| fastText and character n-grams | 20 | trainer | `notebooks/C2_W11_D01_s2_03_fasttext_subwords_STUDENT.ipynb` |
-| Your turn: short against long n-grams, unseen words | 15 | learners | the same notebook |
-| Choosing vectors: corpus, dimensions, skip-gram | 15 | trainer | `notebooks/C2_W11_D01_s2_04_choosing_and_training_vectors_STUDENT.ipynb` |
-| Your turn: three words, three sources, your own word2vec | 15 | learners | the same notebook |
-| Break | 10 | everyone | |
-| Lab: averaged vectors against TF-IDF | 70 | learners | `notebooks/C2_W11_D01_s2_05_lab_avg_vectors_vs_tfidf_STUDENT.ipynb` |
-| Close: the scorecard, recall questions, Assignment 2 set | 10 | trainer | `2_take_home_mandatory/C2_W11_D01_assignment2_typo_fixer_fasttext_STUDENT.ipynb` |
+| Session | Topic | Open |
+|---|---|---|
+| Morning | The bank's question, the metric and the session plan | `1_in_class_training_content/slides/C2_W11_D01_s1_spacy_handout_STUDENT.pdf` |
+| Morning | The spaCy pipeline: tokens, lemmas, POS, domain stop words | `1_in_class_training_content/notebooks/C2_W11_D01_s1_01_spacy_pipeline_STUDENT.ipynb` |
+| Morning | Named entities and the exact-span scorer | `1_in_class_training_content/notebooks/C2_W11_D01_s1_02_named_entities_STUDENT.ipynb` |
+| Morning | Rules: regex, Matcher, PhraseMatcher, EntityRuler | `1_in_class_training_content/notebooks/C2_W11_D01_s1_03_rules_and_matchers_STUDENT.ipynb` |
+| Morning | Lab: the ticket field extractor | `1_in_class_training_content/notebooks/C2_W11_D01_s1_04_lab_ticket_extractor_STUDENT.ipynb` |
+| Afternoon | The bank's question, the metric and the session plan | `1_in_class_training_content/slides/C2_W11_D01_s2_word_vectors_handout_STUDENT.pdf` |
+| Afternoon | Pretrained vectors, cosine by hand, neighbours, analogies | `1_in_class_training_content/notebooks/C2_W11_D01_s2_01_pretrained_word_vectors_STUDENT.ipynb` |
+| Afternoon | Where vectors mislead: two meanings, bias, jargon | `1_in_class_training_content/notebooks/C2_W11_D01_s2_02_where_vectors_mislead_STUDENT.ipynb` |
+| Afternoon | fastText and character n-grams | `1_in_class_training_content/notebooks/C2_W11_D01_s2_03_fasttext_subwords_STUDENT.ipynb` |
+| Afternoon | Choosing vectors: corpus, dimensions, skip-gram | `1_in_class_training_content/notebooks/C2_W11_D01_s2_04_choosing_and_training_vectors_STUDENT.ipynb` |
+| Afternoon | Lab: averaged vectors against TF-IDF | `1_in_class_training_content/notebooks/C2_W11_D01_s2_05_lab_avg_vectors_vs_tfidf_STUDENT.ipynb` |
 
 ## Before the first notebook
 
