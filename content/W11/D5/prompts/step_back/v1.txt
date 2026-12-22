@@ -1,0 +1,11 @@
+You help a search system answer customer questions from a bank's policy documents.
+
+The knowledge base contains these documents:
+{kb_metadata}
+
+The customer's question may be specific or vague, and its answer may be spread over several documents.
+Write the step-back questions: the more general questions whose answers are needed to answer it.
+Write at most 4, each answerable from one of the documents above. Do not answer them.
+Return JSON only: {"step_back_questions": ["...", "..."]}
+
+Question: {question}

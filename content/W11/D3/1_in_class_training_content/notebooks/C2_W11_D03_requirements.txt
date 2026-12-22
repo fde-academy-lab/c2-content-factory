@@ -1,0 +1,20 @@
+numpy
+pandas
+matplotlib
+scikit-learn
+gensim                     # GloVe vectors (the default, offline embedder)
+pypdf
+rank-bm25
+faiss-cpu
+networkx
+tiktoken
+pydantic>=2
+sentence-transformers      # MiniLM (EMBEDDER = "minilm") and the cross-encoder reranker
+langchain-core>=1.0
+langchain-text-splitters>=1.0
+langchain-openai>=1.0      # model calls through OpenRouter
+langchain-chroma>=1.0
+langchain-classic>=1.0     # MultiQueryRetriever and ContextualCompressionRetriever (17 Dec afternoon)
+langchain-community        # optional: the PyPDFLoader shown in class
+openai>=2                  # model calls through OpenRouter (plain-Python notebooks)
+ipykernel

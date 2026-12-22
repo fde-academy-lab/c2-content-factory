@@ -1,0 +1,21 @@
+id,question,reference,source,type
+q01,How many days does a customer have to raise a card dispute?,A card dispute must be raised within 120 days of the transaction date.,01_card_disputes.md,answerable
+q02,Will I get my money back while the bank investigates an unauthorised card transaction?,"If the unauthorised transaction is reported within 3 working days, the Bank gives a temporary credit of the disputed amount within 10 working days while it investigates.",01_card_disputes.md,answerable
+q03,The ATM debited my account but gave no cash. What compensation do I get if the bank is late?,"The Bank must reverse the amount within 5 calendar days of the complaint; if it does not, it pays ₹100 for each day of delay, credited automatically.",01_card_disputes.md,answerable
+q04,"Which form must I sign to dispute a transaction above ₹50,000?","For transactions above ₹50,000 the customer must sign dispute form DF-12, which can be uploaded in the app.",01_card_disputes.md,answerable
+q05,What documents do I need to open a savings account?,"One officially valid document as proof of identity and address (Aadhaar, passport, driving licence, voter ID or NREGA job card), plus a PAN card or Form 60.",02_account_opening_kyc.md,answerable
+q06,What is the charge if my average monthly balance falls below the minimum?,"6% of the shortfall, capped at ₹600 per month; the charge never makes the balance negative.",02_account_opening_kyc.md,answerable
+q07,How often must a low-risk customer update KYC?,Every 10 years.,02_account_opening_kyc.md,answerable
+q08,What happens to the interest if I close my fixed deposit early?,"Interest is recalculated at the rate for the period the deposit actually ran, minus a penalty of 1%; no interest is paid on deposits closed within 7 days.",03_fixed_deposits.md,answerable
+q09,How can I avoid TDS on my fixed deposit interest?,Submit Form 15G (or Form 15H for senior citizens) at the start of each financial year if total income is below the taxable limit.,03_fixed_deposits.md,answerable
+q10,"How much can I borrow against my fixed deposit, and at what rate?","Up to 90% of the deposit's value, at 1% above the deposit's rate.",03_fixed_deposits.md,answerable
+q11,What is the UPI limit per day?,"₹1 lakh per transaction and ₹1 lakh per day, with ₹5 lakh for hospitals, educational institutions and tax payments.",04_digital_payments.md,answerable
+q12,My UPI payment failed but money was debited. When will it come back?,"By the end of the next working day (T+1); if not, the Bank pays ₹100 for each day of delay without the customer asking.",04_digital_payments.md,answerable
+q13,"How much does an IMPS transfer of ₹50,000 cost?","₹5 per transaction, plus 18% GST.",04_digital_payments.md,answerable
+q14,Is there a charge for paying off a floating-rate home loan early?,No. There is no prepayment or foreclosure charge on floating-rate home loans taken by individuals.,05_home_loans.md,answerable
+q15,Who do I contact if the branch does not resolve my complaint within 7 working days?,"Escalate to Level 2, the Nodal Officer for the region; after 30 days the customer can go to the RBI Ombudsman.",06_complaints.txt,answerable
+q16,"What is the UPI limit for the first 24 hours on a new device, and what can a new beneficiary receive by NEFT in that time?","UPI payments are limited to ₹5,000 in total for the first 24 hours after a new device is registered; a newly added beneficiary can receive at most ₹50,000 in the first 24 hours through NEFT or IMPS.",04_digital_payments.md,answerable
+q17,What is the interest rate on a gold loan?,The policies do not cover gold loans.,,unanswerable
+q18,Can I get a credit card with a low CIBIL score?,The policies do not cover credit card eligibility.,,unanswerable
+q19,What is my current account balance?,The policy assistant cannot see account balances.,,unanswerable
+q20,Which mutual fund should I invest in this year?,The policies do not cover investment advice.,,unanswerable

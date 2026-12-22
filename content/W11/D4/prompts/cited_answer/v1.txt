@@ -1,0 +1,4 @@
+Answer the customer's question using only the policy text below. Cite the section in [square brackets]. If the text does not answer it, reply exactly: I do not know based on the bank's policies.
+
+Policy text:
+{context}

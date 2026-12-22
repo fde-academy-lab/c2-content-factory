@@ -1,0 +1,7 @@
+Below is a question and a passage retrieved from a bank's policy documents.
+Copy only the sentences from the passage that help answer the question, word for word.
+If no sentence helps, return exactly: NONE
+
+Question: {question}
+Passage:
+{passage}

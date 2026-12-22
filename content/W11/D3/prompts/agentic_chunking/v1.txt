@@ -1,0 +1,13 @@
+You split a passage from a bank policy into spans for a search index.
+
+A span is a short piece of text that states one fact or rule, with everything needed to understand it on its own.
+Rules:
+- Each span must make sense alone: replace "it", "this" and "the account" with what they refer to.
+- Keep the original wording as far as possible. Do not add facts that are not in the passage.
+- Group sentences that talk about the same fact into one span. Split sentences that state two facts.
+- Return JSON only: {"spans": ["...", "..."]}
+
+Document: {document}
+Section: {section}
+Passage:
+{passage}

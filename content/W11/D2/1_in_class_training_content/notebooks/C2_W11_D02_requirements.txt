@@ -1,0 +1,20 @@
+# Week 11, Tue 15 Dec: sentence embeddings and how LLMs work. CPU only.
+# Install:  pip install -r requirements.txt  &&  python -m spacy download en_core_web_sm
+# If the Build 3 kit already installed the CPU build of PyTorch, keep it; nothing here needs a GPU.
+
+spacy>=3.8,<4
+nltk>=3.9
+gensim>=4.4          # 4.4+ works with NumPy 2
+sentence-transformers>=5.0
+transformers>=4.56   # notebooks use the `dtype=` argument
+torch                # CPU build is enough
+scikit-learn>=1.5
+scipy
+numpy
+pandas>=2.2
+matplotlib
+python-dateutil
+requests
+ipykernel
+openai>=2            # practice_day2/02 calls a model through OpenRouter (optional)
+tiktoken             # optional: count tokens for OpenAI models

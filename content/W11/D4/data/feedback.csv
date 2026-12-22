@@ -1,0 +1,31 @@
+id,text,sentiment,product,needs_follow_up
+f01,"The ATM on MG Road debited ₹5,000 but gave no cash. Five days later still nothing, and no compensation either.",negative,cards,True
+f02,Raised a dispute for a charge I never made and got a temporary credit within a week. Very reassuring.,positive,cards,False
+f03,My debit card was blocked abroad even though I had set travel mode in the app. Had to call twice.,negative,cards,True
+f04,Card replacement arrived in three days. No complaints.,positive,cards,False
+f05,"Why do I need form DF-12 for a ₹60,000 dispute? Uploading it in the app kept failing.",negative,cards,True
+f06,"UPI payment failed, money debited, and it was back the next morning. Good.",positive,payments,False
+f07,UPI refund took four days and nobody paid the ₹100 per day the policy promises.,negative,payments,True
+f08,"New phone, and I could only send ₹5,000 by UPI on the first day. Annoying, but I understand it is for safety.",neutral,payments,False
+f09,NEFT to my landlord went through in twenty minutes on a Sunday. Impressive.,positive,payments,False
+f10,Sent money to the wrong account by mistake. The bank says it cannot reverse it. Is there really nothing you can do?,negative,payments,True
+f11,"IMPS charges are fine, the app shows the fee before I confirm.",positive,payments,False
+f12,Breaking my FD early cost me a 1% penalty nobody mentioned when I opened it.,negative,deposits,True
+f13,Submitted Form 15G in the app in two minutes. No TDS this year.,positive,deposits,False
+f14,"Opened a 1-year FD online. Nothing special, it works.",neutral,deposits,False
+f15,"The loan against my FD was approved the same day, at a fair rate.",positive,deposits,False
+f16,"TDS was deducted at 20% because my PAN was apparently missing, but I gave it at account opening.",negative,deposits,True
+f17,Home loan disbursed on time and the EMI schedule was clear.,positive,loans,False
+f18,My home loan rate went up after the repo change but no one informed me in advance.,negative,loans,True
+f19,"Prepaid part of my floating-rate home loan with no charge, as promised.",positive,loans,False
+f20,I asked about a personal loan at the branch and was told to check the website.,neutral,loans,False
+f21,Account opening took 20 minutes with Aadhaar and PAN. Smooth.,positive,accounts,False
+f22,"Charged for low balance even though my average was above ₹10,000. Please check.",negative,accounts,True
+f23,"My account was partially frozen for KYC. I got only one reminder, not three.",negative,accounts,True
+f24,Updated my KYC by email self-declaration. Took a day to reflect.,neutral,accounts,False
+f25,Added my mother as nominee in the app in a minute.,positive,accounts,False
+f26,"Complained at the branch, no reply in 10 days. Who do I escalate to?",negative,other,True
+f27,"The nodal officer called me back within two days and fixed my issue. Thank you, Ritu.",positive,other,False
+f28,Your helpline hold music is too loud.,negative,other,False
+f29,I visited the branch to update my address. Staff were polite; it took about 30 minutes.,neutral,accounts,False
+f30,"Someone called claiming to be from the bank and asked for my OTP. I did not share it, but please warn customers.",neutral,payments,True
