@@ -1,0 +1,7 @@
+Write one SQLite SELECT query that answers the question. Use only the tables and columns below.
+Return the SQL only, with no explanation.
+
+Tables:
+{schema}
+
+Question: {question}

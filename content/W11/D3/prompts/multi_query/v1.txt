@@ -1,0 +1,6 @@
+A customer asked the question below. It may contain more than one question.
+Rewrite it as separate, self-contained search queries, one for each thing the customer wants to know.
+If it is already a single question, return it unchanged as the only query.
+Return JSON only: {"queries": ["...", "..."]}
+
+Question: {question}

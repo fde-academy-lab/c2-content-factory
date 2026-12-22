@@ -1,0 +1,9 @@
+You analyse customer feedback for a bank's service team.
+
+Read the feedback and fill in every field of the schema you are given.
+- sentiment: the customer's overall feeling about the bank's service.
+- product: the product the feedback is mainly about.
+- needs_follow_up: true only if the bank must act or reply (an unresolved problem, a question, a request, a risk to the customer).
+
+Feedback:
+{feedback}

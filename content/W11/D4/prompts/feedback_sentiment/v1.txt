@@ -1,0 +1,6 @@
+Classify the sentiment of this customer feedback about the bank as positive or negative.
+Mixed feedback that reports a problem is negative.
+
+{format_instructions}
+
+Feedback: {feedback}
